@@ -1,1 +1,53 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunlearn</title>
+  <style>
+    body { font-family: Tahoma, Arial, sans-serif; margin: 0; background: #f4f7fb; color: #1f2937; }
+    header { background: #2563eb; color: #fff; padding: 24px; text-align: center; }
+    nav { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; background: #fff; padding: 10px; }
+    button { border: none; background: #dbeafe; color: #1e40af; padding: 8px 14px; border-radius: 999px; font-weight: bold; cursor: pointer; }
+    .box { max-width: 800px; margin: 20px auto; background: #fff; padding: 20px; border-radius: 14px; }
+    .tab { display: none; }
+    .tab.show { display: block; }
+    .card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; margin-bottom: 10px; background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sunlearn</h1>
+    <p>منصة المدرسة للحصص والواجبات والتواصل</p>
+  </header>
+  <nav>
+    <button onclick="openTab('c')">الحصص</button>
+    <button onclick="openTab('h')">الواجبات</button>
+    <button onclick="openTab('a')">الإعلانات</button>
+  </nav>
+  <div class="box">
+    <div id="c" class="tab show">
+      <h2>جدول الحصص</h2>
+      <div class="card"><strong>9:00 ص:</strong> الرياضيات</div>
+      <div class="card"><strong>10:15 ص:</strong> اللغة الإنجليزية</div>
+      <div class="card"><strong>11:30 ص:</strong> العلوم</div>
+    </div>
+    <div id="h" class="tab">
+      <h2>الواجبات</h2>
+      <div class="card"><strong>العلوم:</strong> تلخيص درس دورة الماء.</div>
+      <div class="card"><strong>الرياضيات:</strong> حل الصفحة 42.</div>
+    </div>
+    <div id="a" class="tab">
+      <h2>الإعلانات</h2>
+      <div class="card">أهلاً بكم في منصة Sunlearn.</div>
+    </div>
+  </div>
+  <script>
+    function openTab(id) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('show'));
+      document.getElementById(id).classList.add('show');
+    }
+  </script>
+</body>
+</html>
